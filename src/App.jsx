@@ -1,10 +1,15 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
 import "./App.css";
+import Slides from "./slides";
 
 function App() {
   return (
-    <>
-      <h1>Coming Soon</h1>
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Slides />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
